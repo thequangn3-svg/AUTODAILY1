@@ -1,0 +1,16 @@
+{
+  "Name": "智能代理人",
+  "DisplayName": "Tác Nhân Thông Minh",
+  "GameVersion": 0.97361,
+  "Version": 1.4,
+  "Desc": "[作者]\r\n    1319977100\r\n[简介]\r\nBật MOD này mới có thể tự động quản lý sự kiện thế lực。\n\n[color=#FF0000]Chức năng chính：[/color]\n     Khi sự kiện thế lực xuất hiện, [color=#FFFF00]không cần lựa chọn thủ công[/color], sau khi thanh thời gian kết thúc, hệ thống sẽ tự động chọn phương án xử lý đã được thiết lập sẵn trong MOD。\n\n[color=#FF0000]Lưu ý：[/color]\n     1. Khi sự kiện thế lực xuất hiện, [color=#FFFF00]vẫn có thể chọn phương án xử lý thủ công[/color]。\n     2. Một số sự kiện có nhiều phương án đúng, MOD sẽ mặc định chọn một trong số đó. Nếu thấy cần thiết, bạn vẫn có thể chọn lại thủ công。\n     3. Một số sự kiện yêu cầu tiêu hao linh thạch。\n     4. Một số sự kiện có yêu cầu về chỉ số năng lực, MOD hiện chưa hỗ trợ lựa chọn theo năng lực, phần này sẽ được hoàn thiện sau。\n\n[color=#FF0000]Lời cuối：[/color]\n     [color=#FFFF00]Trong game nhấn F10 để xem tập tin trợ giúp (Help), ghi lại toàn bộ phương án xử lý cho các sự kiện。[/color]\n\nCuối cùng là đôi lời của tác giả: Đây là lần đầu tác giả làm MOD, khó tránh khỏi thiếu sót. Mọi ý kiến đóng góp hoặc báo lỗi đều rất hoan nghênh.",
+  "Author": "Đại Hải",
+  "UIPackage": null,
+  "ID": "2033247609",
+  "Flag": -538076940,
+  "Tags": ["Chức năng", "Tiện ích", "Loại trừ Thiên giới"],
+  "IncreasedDesc": "",
+  "IsInsideCreat": false,
+  "Previews": [],
+  "ParentModInfo": null
+}
